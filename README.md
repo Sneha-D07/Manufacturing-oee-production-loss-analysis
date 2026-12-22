@@ -67,6 +67,7 @@ The dashboard contains four pages:
 - `excel/` – Source dataset files and documentation.
 - `sql/` – Data validation and manufacturing analysis SQL scripts.
 - `powerbi/` – Power BI dashboard and documentation.
+-   - [View Power BI Dashboard & Screenshots](powerbi/)
 
 ## Conclusion
 
